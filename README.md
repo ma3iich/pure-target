@@ -791,3 +791,9 @@ Yes, it is MIT licensed: free to use, modify and share. Just keep the copyright 
 </div>
 
 </details>
+
+---
+
+**Du même auteur :** [Pure Multicharacter](https://github.com/ma3iich/pure_multicharacter), choix du perso sur la plage, arrivée en avion et choix du lieu en taxi (payant).
+
+**Also by ma3iich:** [Pure Multicharacter](https://github.com/ma3iich/pure_multicharacter), character selection on the beach, arrival by plane and taxi spawn (paid).
